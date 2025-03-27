@@ -1,4 +1,6 @@
-- The CIA Triad
+# The Confidentiality, Integrity, and Availability (CIA) Triad
+
+The CIA Triad
 When defining security, it is
 common to use the CIA Triad:
 Confidentiality, Integrity,
