@@ -45,8 +45,9 @@ at which data is collected and digitally
 stored across all industries, the push
 for privacy legislation and compliance
 with existing policies steadily grows.
-General Data Protection
-Regulation
+
+- General Data Protection Regulation
+
 An example of a law with multinational
 implications is the European Union’s General
 Data Protection Regulation (GDPR) which
