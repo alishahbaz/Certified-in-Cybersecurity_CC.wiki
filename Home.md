@@ -1,15 +1,15 @@
 Certified-in-Cybersecurity_CC
 
 
-Domain 1: Security Principles
-Domain 2: Incident Response, Business Continuity and Disaster
-Domain 3: Access Control Concepts
-Domain 4: Network Security
-Domain 5: Security Operations
-Case Study: JavaSIP
-Course Conclusion & Final Assessment
-Flash Cards
-Glossary
+- **_Domain 1: Security Principles_**
+- **_Domain 2: Incident Response, Business Continuity and Disaster_**
+- **_Domain 3: Access Control Concepts_**
+- **_Domain 4: Network Security_**
+- **_Domain 5: Security Operations_**
+- **_Case Study: JavaSIP_**
+- **_Course Conclusion & Final Assessment_**
+- **_Flash Cards_**
+- **_Glossary_**
 
 
 
