@@ -225,6 +225,22 @@ at all levels—national, regional, and local—and ensure they are compliant wi
 
 #### **Standards** 
 
+Organizations use *multiple  standards* as part of their  *information systems security programs*, both  as compliance documents and as  advisories or guidelines.
+
+Standards cover  a broad range  of issues and ideas  and may provide  assurance that an  organization is operating with  policies and procedures  that support regulations and widely accepted best practices.
+
+The  *International Organization  for Standardization  (ISO)* develops  and publishes  international standards  on a  variety of  technical subjects,  including information systems  and information security,  as well as encryption  standards. ISO solicits  input from the  international community of experts  to provide input on its standards prior to publishing. Documents outlining ISO standards may be purchased online.
+
+
+The *National Institute of Standards and Technology (NIST)* is a United States government agency under the Department of Commerce and publishes a variety of technical standards in addition to information technology and information security standards
+
+Many of the  standards issued by NIST  are requirements for U.S.  government agencies and are  considered recommended standards by  industries worldwide. NIST standards solicit and integrate input from the industry and are free to download from the NIST website
+
+Finally, think about  how computers talk to other computers  across the globe. People speak different  languages and do not always understand  each other. How are computers able to communicate? Through standards, of course.
+
+
+Thanks to the  Internet Engineering Task Force (IETF), there  are standards in communication protocols  that ensure all computers can connect  with each other across borders, even when the operators  do not speak the same language. The Institute of Electrical and Electronics  Engineers (IEEE) also sets standards for telecommunications, computer engineering, and similar disciplines.
+
 
 #### **Policies**
 
