@@ -89,3 +89,59 @@ on process, control, monitoring, or incident response and recovery.
 
 If you’re working with a smaller organization, or one that lacks any kind of risk management and mitigation plan and
 program, you might have the opportunity to help fill that planning void.
+
+
+## Theoretical Example: Code of Ethics
+
+Here is an example of an ethical question that might come up for cyber security professionals. An organization handling top secret and other sensitive information was hiring new employees at its facility. It used a retinal scanner to grant access to high security areas including where prospective employees were interviewed, retinal scanners, unbeknownst to most people can not only match blood vessels in an individual's retina, but they can also tell the difference between males and females further, they can tell whether a female is pregnant. The organization used this information gathered by its access control system to discriminate against female candidates for the positions. It was seeking to fill allowing this data to be accessed by those making hiring decisions was indisputably in violation of the code of ethics which states that information security professionals must act honorably honestly justly responsibly and legally. Here's another example, the security manager for an organization heard from a network administrator who reported another user for violating the organization's acceptable use policy. When the security manager investigated the matter, he discovered several pertinent facts. The user did violate the policy. The violation was not a criminal matter. The network administrator had the it permissions to monitor the user. The network administrator was not tasked with monitoring the user nor was the administrator tasked with randomly monitoring all users. The network administrator would not say how the administrator came to learn that the user was violating policy in talking with colleagues of both people. It became clear that there was a personal conflict between the administrator and the user. In many jurisdictions. The organization can use any information regardless of source to make labor decisions. So yes, the organization could use this information against the user. The user violated the policy but did not break the law depending on how egregious the infraction was. The organization may choose to punish the user for the violation because the administrator would not explain why he was monitoring the user. It makes his actions suspect at best and nefarious at worst. The administrator violated the trust given to him by the organization. As an it professional, the administrator was expected to use authority and permissions in an adult and objective manner. This situation is almost certainly an example of the administrator using authority to settle a personal grievance. The administrator should be punished much more severely than the user firing. The administrator is not untoward. This person may have opened the organization up to a lawsuit for creating a hostile work environment which may have an impact risk that exceeds whatever policy violation the user committed, whether the administrator was terminated or not, his actions were in clear contradiction of the code of ethics.
+
+# Ethical Dilemmas in Cybersecurity
+
+## Example 1: Retinal Scanners & Hiring Discrimination
+
+### **Scenario**
+An organization handling top-secret information used retinal scanners for access control. Unbeknownst to most, these scanners could determine gender and detect pregnancy. The organization used this biometric data to discriminate against female candidates in hiring decisions.
+
+### **Ethical Issues**
+- **Violation of Privacy**: Collecting and using biometric data beyond its intended purpose (identity verification) without user consent is unethical.
+- **Discrimination**: Rejecting candidates based on biological data is unfair and violates equal opportunity principles.
+- **Breach of Trust**: Employees expect their biometric data to be used responsibly; misusing it damages trust.
+- **Legal Risks**: This practice may violate privacy and anti-discrimination laws.
+
+### **Ethical Response**
+- Biometric data should be used **only** for access control and must comply with privacy laws.
+- Any additional data collection must be **transparent** and require **explicit consent**.
+- Organizations should implement **clear policies** limiting how biometric data is stored and used.
+
+---
+
+## Example 2: IT Administrator Misusing Privileges
+
+### **Scenario**
+A security manager was alerted to a policy violation by a network administrator. Upon investigation, the manager found that:
+- The user **did** violate company policy but **did not commit a crime**.
+- The administrator had IT permissions to monitor the user but was **not authorized** to do so.
+- The administrator refused to disclose how they discovered the violation.
+- A **personal conflict** existed between the administrator and the user.
+
+### **Ethical Issues**
+- **Abuse of Power**: The administrator misused monitoring privileges for personal reasons.
+- **Lack of Justification**: IT professionals must have a valid reason before accessing user data.
+- **Fairness in Enforcement**: Using unauthorized monitoring sets a dangerous precedent for workplace surveillance.
+- **Legal & Business Risks**: The organization could face lawsuits for wrongful monitoring and privacy violations.
+
+### **Ethical Response**
+- The administrator should face serious consequences, potentially **termination**, for violating ethical standards.
+- Companies should enforce **strict policies** on monitoring and access control.
+- Employees must be trained on **acceptable use of privileged access** to prevent abuse.
+
+---
+
+## Conclusion
+Cybersecurity professionals must not only protect systems but also uphold ethical and legal standards. Organizations should:
+- **Clearly define** access control policies.
+- **Limit** the collection and use of sensitive data.
+- **Ensure transparency** in monitoring and decision-making processes.
+- **Train** employees on ethical considerations in cybersecurity.
+
+By maintaining these principles, companies can balance security, privacy, and fairness in the workplace.
