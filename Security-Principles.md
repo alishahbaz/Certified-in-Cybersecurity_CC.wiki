@@ -208,12 +208,12 @@ How are regulations, standards, policies, and procedures related? It might help 
 
 - Regulations are commonly issued in the form of laws, usually from government (not to be confused with governance) and typically carry financial penalties for non-compliance
 
-### *Governance*
+- *Governance hierarchy*
 
 **Regulations >> Standards >> Policies >> Procedures**
 
 
-#### **Regulations and Laws**
+### **Regulations and Laws**
 
 Regulations and associated fines and penalties can be imposed by governments at the national, regional, or local level Because regulations and laws can be imposed and enforced differently in different parts of the world, here are a few examples to connect the concepts to actual regulations.
 
@@ -223,7 +223,7 @@ The General Data Protection Regulation (GDPR) was enacted by the European Union 
 at all levels—national, regional, and local—and ensure they are compliant with the most restrictive regulation
 
 
-#### **Standards** 
+### **Standards** 
 
 Organizations use *multiple  standards* as part of their  *information systems security programs*, both  as compliance documents and as  advisories or guidelines.
 
@@ -242,8 +242,14 @@ Finally, think about  how computers talk to other computers  across the globe. P
 Thanks to the  Internet Engineering Task Force (IETF), there  are standards in communication protocols  that ensure all computers can connect  with each other across borders, even when the operators  do not speak the same language. The Institute of Electrical and Electronics  Engineers (IEEE) also sets standards for telecommunications, computer engineering, and similar disciplines.
 
 
-#### **Policies**
+### **Policies**
 
+Policy is informed by applicable law(s) and specifies which standards and guidelines the organization will follow. Policy is broad but not detailed; it establishes context and sets out strategic direction and priorities. Governance policies are used to moderate and control decision- making, to ensure compliance when necessary, and to guide the creation and implementation of other policies. Policies are often written at many levels across the organization. High- level governance policies are used by senior executives to shape and control decision-making processes.
 
-#### **Procedures**
+Other high-level policies direct the behavior and activity of the entire organization as it moves toward goals and objectives. Functional areas such as human resources management, finance and accounting, and security and asset protection usually have their own sets of policies. Whether imposed by laws and regulations or by contracts, the need for compliance might also require the development of specific high-level policies that are documented and assessed for their effective use by the organization. Policies are implemented, or carried out, by people; for that, someone must expand the policies from statements of intent and direction into step-by- step instructions, or procedures
 
+### **Procedures**
+
+Procedures define the explicit, repeatable activities necessary to accomplish a specific task or set of tasks. They provide supporting data, decision criteria, or other explicit knowledge needed to perform each task. Procedures can address one-time or infrequent actions or common, regular occurrences.
+
+In addition, procedures establish the measurement criteria and methods to use to determine whether a task has been successfully completed. Properly documenting procedures and training personnel on how to locate and follow them is necessary for deriving the maximum organizational benefits from procedures
