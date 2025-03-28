@@ -103,42 +103,42 @@ Here is an example of an ethical question that might come up for cyber security 
 #### **Scenario**
 An organization handling top-secret information used retinal scanners for access control. Unbeknownst to most, these scanners could determine gender and detect pregnancy. The organization used this biometric data to discriminate against female candidates in hiring decisions.
 
-### **Ethical Issues**
+#### **Ethical Issues**
 - **Violation of Privacy**: Collecting and using biometric data beyond its intended purpose (identity verification) without user consent is unethical.
 - **Discrimination**: Rejecting candidates based on biological data is unfair and violates equal opportunity principles.
 - **Breach of Trust**: Employees expect their biometric data to be used responsibly; misusing it damages trust.
 - **Legal Risks**: This practice may violate privacy and anti-discrimination laws.
 
-### **Ethical Response**
+#### **Ethical Response**
 - Biometric data should be used **only** for access control and must comply with privacy laws.
 - Any additional data collection must be **transparent** and require **explicit consent**.
 - Organizations should implement **clear policies** limiting how biometric data is stored and used.
 
 ---
 
-## Example 2: IT Administrator Misusing Privileges
+#### Example 2: IT Administrator Misusing Privileges
 
-### **Scenario**
+#### **Scenario**
 A security manager was alerted to a policy violation by a network administrator. Upon investigation, the manager found that:
 - The user **did** violate company policy but **did not commit a crime**.
 - The administrator had IT permissions to monitor the user but was **not authorized** to do so.
 - The administrator refused to disclose how they discovered the violation.
 - A **personal conflict** existed between the administrator and the user.
 
-### **Ethical Issues**
+#### **Ethical Issues**
 - **Abuse of Power**: The administrator misused monitoring privileges for personal reasons.
 - **Lack of Justification**: IT professionals must have a valid reason before accessing user data.
 - **Fairness in Enforcement**: Using unauthorized monitoring sets a dangerous precedent for workplace surveillance.
 - **Legal & Business Risks**: The organization could face lawsuits for wrongful monitoring and privacy violations.
 
-### **Ethical Response**
+#### **Ethical Response**
 - The administrator should face serious consequences, potentially **termination**, for violating ethical standards.
 - Companies should enforce **strict policies** on monitoring and access control.
 - Employees must be trained on **acceptable use of privileged access** to prevent abuse.
 
 ---
 
-## Conclusion
+#### Conclusion
 Cybersecurity professionals must not only protect systems but also uphold ethical and legal standards. Organizations should:
 - **Clearly define** access control policies.
 - **Limit** the collection and use of sensitive data.
@@ -146,3 +146,8 @@ Cybersecurity professionals must not only protect systems but also uphold ethica
 - **Train** employees on ethical considerations in cybersecurity.
 
 By maintaining these principles, companies can balance security, privacy, and fairness in the workplace.
+
+
+### Authentication
+
+
