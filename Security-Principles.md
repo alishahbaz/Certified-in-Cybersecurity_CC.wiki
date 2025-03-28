@@ -1,89 +1,34 @@
-# The Confidentiality, Integrity, and Availability (CIA) Triad
+## The Confidentiality, Integrity, and Availability (CIA) Triad
 
-The CIA Triad
-When defining security, it is
-common to use the CIA Triad:
-Confidentiality, Integrity,
-and Availability.
-Confidentiality
-Integrity
-Availability
+The CIA Triad When defining security, it is common to use the CIA Triad: Confidentiality, Integrity,and Availability.
+- Confidentiality
+- Integrity
+- Availability
 
-- Confidentiality means
-permitting authorized access
-to information while at the
-same time protecting it from
-improper disclosure.
-- Integrity is the property of
-information whereby it is
-recorded, used, and maintained
-in a way that ensures its
-completeness, accuracy, internal
-consistency, and usefulness for a
-stated purpose.
-- Availability means that systems
-and data are accessible at the
-time users need them.
+- Confidentiality means permitting authorized access to information while at the same time protecting it from improper disclosure.
 
-The purpose of these terms is to
-describe security using relevant and
-meaningful words that make security
-more understandable to management
+- Integrity is the property of information whereby it is recorded, used, and maintained in a way that ensures its
+  completeness, accuracy, internal consistency, and usefulness for a stated purpose.
+
+- Availability means that systems and data are accessible at the time users need them.
+
+
+The purpose of these terms is to describe security using relevant and meaningful words that make security more understandable to management
 and users and define its purpose.
 
 - Privacy
 
-Privacy is the right of an
-individual to control the
-distribution of information
-about themselves.
-While security and privacy both focus
-on the protection of personal and
-sensitive data, there is a difference
-between them. With the increasing rate
-at which data is collected and digitally
-stored across all industries, the push
-for privacy legislation and compliance
-with existing policies steadily grows.
+Privacy is the right of an individual to control the distribution of information about themselves. While security and privacy both focus
+on the protection of personal and sensitive data, there is a difference between them. 
+With the increasing rate at which data is collected and digitally stored across all industries, the push for privacy legislation and compliance with existing policies steadily grows.
 
 - General Data Protection Regulation
 
-An example of a law with multinational
-implications is the European Union’s General
-Data Protection Regulation (GDPR) which
-applies to all organizations, foreign or
-domestic, doing business in the EU or any
-persons in the EU. Companies operating
-or doing business within the United States
-may also fall under several state legislations
-that regulate the collection and use of
-consumer data and privacy. Likewise,
-member nations of the EU enact laws to
-put GDPR into practice and sometimes
-add more stringent requirements.
-In today’s global economy, privacy
-legislation and regulations on privacy
-and data protection can impact
-corporations and industries regardless
-of physical location. Global privacy is an
-especially crucial issue when considering
-requirements regarding the collection and
-security of personal information. There
-are several laws that define privacy and
-data protection, which periodically change.
-Ensuring that protective security measures
-are in place is not enough to meet privacy
-regulations or to protect a company
-from incurring penalties or fines from
-mishandling, misuse, or improper protection
-of personal or private information.
-These laws, including national- and state-
-level laws, dictate that any entity anywhere
-in the world handling the private data of
-people in a particular legal jurisdiction
-must abide by its privacy requirements. It
-is important to have an understanding of
-how these laws apply to your organization
+An example of a law with multinational implications is the European Union’s General Data Protection Regulation (GDPR) which applies to all organizations, foreign or domestic, doing business in the EU or any persons in the EU. Companies operating or doing business within the United States may also fall under several state legislations that regulate the collection and use of consumer data and privacy. Likewise, member nations of the EU enact laws to put GDPR into practice and sometimes add more stringent requirements.
+In today’s global economy, privacy legislation and regulations on privacy and data protection can impact corporations and industries regardless of physical location. Global privacy is an especially crucial issue when considering requirements regarding the collection and
+security of personal information. There are several laws that define privacy and data protection, which periodically change.
+Ensuring that protective security measures are in place is not enough to meet privacy regulations or to protect a company from incurring penalties or fines from mishandling, misuse, or improper protection of personal or private information.
+These laws, including national- and state-level laws, dictate that any entity anywhere in the world handling the private data of people in a particular legal jurisdiction must abide by its privacy requirements. It is important to have an understanding of how these laws apply to your organization
 
 ## Introduction to Risk Management
 
