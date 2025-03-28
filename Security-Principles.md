@@ -174,21 +174,21 @@ Simply put, authentication is a process to prove the identity of the requestor. 
 
 The Preamble states the purpose and intent of the ISC2 Code of Ethics.
 
-● The safety and welfare of society and the common good, duty to our principles, and duty to each other require that we adhere and be seen to adhere to the highest ethical standards of behavior.
+- The safety and welfare of society and the common good, duty to our principles, and duty to each other require that we adhere and be seen to adhere to the highest ethical standards of behavior.
 
-● Therefore, strict adherence to this Code is a condition of certification.
+- Therefore, strict adherence to this Code is a condition of certification.
 
 #### ISC2 Code of Ethics Canons
 
 The Canons represent the important beliefs held in common by the members of ISC2. Cybersecurity professionals who are members of ISC2 have a duty to the following four entities in the Canons.
 
-● Protect society, the common good, necessary public trust and confidence, and the infrastructure.
+- Protect society, the common good, necessary public trust and confidence, and the infrastructure.
 
-● Act honorably, honestly, justly, responsibly, and legally.
+- Act honorably, honestly, justly, responsibly, and legally.
 
-● Provide diligent and competent service to principles.
+- Provide diligent and competent service to principles.
 
-● Advance and protect the profession
+- Advance and protect the profession
 
 ---
 
@@ -200,15 +200,15 @@ When leaders and management implement the systems and structures that the organi
 
 How are regulations, standards, policies, and procedures related? It might help to look at the list in reverse.
 
-● Procedures are the detailed steps to complete a task that support departmental or organizational policies.
+- Procedures are the detailed steps to complete a task that support departmental or organizational policies.
 
-● Policies are put in place by organizational governance, such as executive management, to provide guidance in all activities to ensure that the organization supports industry standards and regulations.
+- Policies are put in place by organizational governance, such as executive management, to provide guidance in all activities to ensure that the organization supports industry standards and regulations.
 
-● Standards are often used by governance teams to provide a framework to introduce policies and procedures in support of regulations.
+- Standards are often used by governance teams to provide a framework to introduce policies and procedures in support of regulations.
 
-● Regulations are commonly issued in the form of laws, usually from government (not to be confused with governance) and typically carry financial penalties for non-compliance
+- Regulations are commonly issued in the form of laws, usually from government (not to be confused with governance) and typically carry financial penalties for non-compliance
 
-- Governance
+### Governance
 
 Regulations >> Standards >> Policies >> Procedures
 
