@@ -208,12 +208,12 @@ How are regulations, standards, policies, and procedures related? It might help 
 
 - Regulations are commonly issued in the form of laws, usually from government (not to be confused with governance) and typically carry financial penalties for non-compliance
 
-### Governance
+### *Governance*
 
-Regulations >> Standards >> Policies >> Procedures
+**Regulations >> Standards >> Policies >> Procedures**
 
 
-**Regulations and Laws**
+#### **Regulations and Laws**
 
 Regulations and associated fines and penalties can be imposed by governments at the national, regional, or local level Because regulations and laws can be imposed and enforced differently in different parts of the world, here are a few examples to connect the concepts to actual regulations.
 
@@ -223,11 +223,11 @@ The General Data Protection Regulation (GDPR) was enacted by the European Union 
 at all levels—national, regional, and local—and ensure they are compliant with the most restrictive regulation
 
 
-**Standards**
+#### **Standards** 
 
 
-**Policies**
+#### **Policies**
 
 
-**Procedures**
+#### **Procedures**
 
