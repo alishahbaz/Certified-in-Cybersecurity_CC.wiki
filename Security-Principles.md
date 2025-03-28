@@ -209,5 +209,12 @@ How are regulations, standards, policies, and procedures related? It might help 
 ● Regulations are commonly issued in the form of laws, usually from government (not to be confused with governance) and typically carry financial penalties for non-compliance
 
 - Governance
+
 Regulations >> Standards >> Policies >> Procedures
+
+
+-- Regulations and Laws
+
+   
+
 
