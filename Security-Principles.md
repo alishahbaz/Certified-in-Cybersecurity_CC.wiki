@@ -98,9 +98,9 @@ Here is an example of an ethical question that might come up for cyber security 
 
 
 
-## Example 1: Retinal Scanners & Hiring Discrimination
+### Example 1: Retinal Scanners & Hiring Discrimination
 
-### **Scenario**
+#### **Scenario**
 An organization handling top-secret information used retinal scanners for access control. Unbeknownst to most, these scanners could determine gender and detect pregnancy. The organization used this biometric data to discriminate against female candidates in hiring decisions.
 
 ### **Ethical Issues**
