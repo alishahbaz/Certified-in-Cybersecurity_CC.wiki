@@ -51,6 +51,8 @@ and assets are familiar to most cybersecurity professionals.
 When making decisions based on risk priorities, organizations must evaluate the likelihood and impact of the risk as well as their tolerance
 for different sorts of risk. A company in Hawaii is more concerned about the risk of volcanic eruptions than a company in Chicago, but the Chicago company will have to plan for blizzards. In those cases, determining risk tolerance is up to the executive management and board of directors. If a company chooses to ignore or accept risk, exposing workers to asbestos, for example, it puts the company in a position of tremendous liability. Decision Making Based on Risk Priorities
 
+Who is responsible for determining risk tolerance in an organization? Executive management and board of directors
+
 ## Threats, Vulnerabilities and Likelihood
 
 Tourists are popular targets for pickpockets. The existence of pickpockets in a crowded tourist spot is a threat to the people gathered there. That threat applies to everyone in the vicinity, even other pickpockets, if you are in the vicinity, and a pickpocket has identified you as a target. You are facing a threat actor whether you know it or not, the approach and technique taken by the pickpocket is their threat vector. Let's say the pickpocket chooses you as a target because they see that it will be easier or more profitable to steal from you. Maybe you are distracted have jewelry that is easy to snatch or appear weak and less likely to put up a struggle. In other words, you appear more vulnerable than the other tourists and the pickpocket feels that they can exploit that vulnerability or weakness.
