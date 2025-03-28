@@ -33,6 +33,8 @@ security of personal information. There are several laws that define privacy and
 Ensuring that protective security measures are in place is not enough to meet privacy regulations or to protect a company from incurring penalties or fines from mishandling, misuse, or improper protection of personal or private information.
 These laws, including national- and state-level laws, dictate that any entity anywhere in the world handling the private data of people in a particular legal jurisdiction must abide by its privacy requirements. It is important to have an understanding of how these laws apply to your organization
 
+---
+
 ## Introduction to Risk Management
 
 Information assurance and cyber security are greatly involved with the risk management process. The level of cyber security required depends on the level of risk. The entity is willing to accept that is the potential consequences of what's going on in our environment. Once we evaluate this risk, then we will implement security controls to mitigate the risk to the level that we find acceptable risks can be from cyber attacks such as malware, social engineering or denial of service attacks or from other situations that affect our environment such as fire, violent crime or natural disasters with well designed risk management technologies. We can recognize vulnerabilities and threats and calculate the likelihood and the potential impact of each threat.
@@ -114,7 +116,7 @@ An organization handling top-secret information used retinal scanners for access
 - Any additional data collection must be **transparent** and require **explicit consent**.
 - Organizations should implement **clear policies** limiting how biometric data is stored and used.
 
----
+
 
 #### Example 2: IT Administrator Misusing Privileges
 
@@ -136,7 +138,7 @@ A security manager was alerted to a policy violation by a network administrator.
 - Companies should enforce **strict policies** on monitoring and access control.
 - Employees must be trained on **acceptable use of privileged access** to prevent abuse.
 
----
+
 
 #### Conclusion
 Cybersecurity professionals must not only protect systems but also uphold ethical and legal standards. Organizations should:
@@ -192,4 +194,6 @@ The Canons represent the important beliefs held in common by the members of ISC2
 ---
 
 ### **Governance Elements**
+
+Any business or *organization exists to fulfill a purpose*, whether it is to provide raw materials to an industry, manufacture equipment to build computer hardware, develop software applications, construct buildings, or provide goods and services. To complete the objective requires that decisions are made, rules and practices are defined, and policies and procedures are in place to guide the organization in its pursuit of achieving its goals and mission
 
