@@ -189,5 +189,7 @@ The Canons represent the important beliefs held in common by the members of ISC2
 
 ● Advance and protect the profession
 
+---
 
+### **Governance Elements**
 
