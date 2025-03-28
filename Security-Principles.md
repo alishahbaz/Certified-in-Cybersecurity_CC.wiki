@@ -1,9 +1,11 @@
 ## The Confidentiality, Integrity, and Availability (CIA) Triad
 
 The CIA Triad When defining security, it is common to use the CIA Triad: Confidentiality, Integrity,and Availability.
-- Confidentiality
-- Integrity
-- Availability
+●  Confidentiality
+
+●  Integrity
+
+●  Availability
 
 - Confidentiality means permitting authorized access to information while at the same time protecting it from improper disclosure.
 
@@ -78,13 +80,11 @@ strategic, tactical, and operational plan
 Takeaways to remember about risk identification:
 
 ● Identify risk to communicate it clearly.
-● Employees at all levels of the organization
-are responsible for identifying risk.
-● Identify risk to protect against it.
-Security professionals are likely to assist in
-risk assessment at a system level, focusing
-on process, control, monitoring, or incident
-response and recovery.
+
+● Employees at all levels of the organization are responsible for identifying risk.
+
+● Identify risk to protect against it. Security professionals are likely to assist in risk assessment at a system level, focusing
+on process, control, monitoring, or incident response and recovery.
 
 If you’re working with a smaller organization, or one that lacks any kind of risk management and mitigation plan and
 program, you might have the opportunity to help fill that planning void.
