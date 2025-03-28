@@ -117,7 +117,6 @@ An organization handling top-secret information used retinal scanners for access
 - Organizations should implement **clear policies** limiting how biometric data is stored and used.
 
 
-
 #### Example 2: IT Administrator Misusing Privileges
 
 #### **Scenario**
@@ -208,4 +207,7 @@ How are regulations, standards, policies, and procedures related? It might help 
 ● Standards are often used by governance teams to provide a framework to introduce policies and procedures in support of regulations.
 
 ● Regulations are commonly issued in the form of laws, usually from government (not to be confused with governance) and typically carry financial penalties for non-compliance
+
+- Governance
+Regulations >> Standards >> Policies >> Procedures
 
