@@ -34,6 +34,20 @@ These laws, including national- and state-level laws, dictate that any entity an
 
 Information assurance and cyber security are greatly involved with the risk management process. The level of cyber security required depends on the level of risk. The entity is willing to accept that is the potential consequences of what's going on in our environment. Once we evaluate this risk, then we will implement security controls to mitigate the risk to the level that we find acceptable risks can be from cyber attacks such as malware, social engineering or denial of service attacks or from other situations that affect our environment such as fire, violent crime or natural disasters with well designed risk management technologies. We can recognize vulnerabilities and threats and calculate the likelihood and the potential impact of each threat.
 
+- Risk Management Terminology
+Security professionals use their knowledge and skills to examine operational risk management, determine how to use risk data effectively, work cross functionally,and report actionable information and findings to the stakeholders concerned.Terms such as threats, vulnerabilities,
+and assets are familiar to most cybersecurity professionals.
+
+● An asset
+is something in need of protection.
+● A vulnerability
+is a gap or weakness in those
+protection efforts.
+● A threat
+is something or someone that
+aims to exploit a vulnerability to
+thwart protection efforts.
+
 ## Threats, Vulnerabilities and Likelihood
 
 Tourists are popular targets for pickpockets. The existence of pickpockets in a crowded tourist spot is a threat to the people gathered there. That threat applies to everyone in the vicinity, even other pickpockets, if you are in the vicinity, and a pickpocket has identified you as a target. You are facing a threat actor whether you know it or not, the approach and technique taken by the pickpocket is their threat vector. Let's say the pickpocket chooses you as a target because they see that it will be easier or more profitable to steal from you. Maybe you are distracted have jewelry that is easy to snatch or appear weak and less likely to put up a struggle. In other words, you appear more vulnerable than the other tourists and the pickpocket feels that they can exploit that vulnerability or weakness.
