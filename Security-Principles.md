@@ -195,5 +195,5 @@ The Canons represent the important beliefs held in common by the members of ISC2
 
 ### **Governance Elements**
 
-Any business or *organization exists to fulfill a purpose*, whether it is to provide raw materials to an industry, manufacture equipment to build computer hardware, develop software applications, construct buildings, or provide goods and services. To complete the objective requires that decisions are made, rules and practices are defined, and policies and procedures are in place to guide the organization in its pursuit of achieving its goals and mission
+Any business or **organization exists to fulfill a purpose**, whether it is to provide raw materials to an industry, manufacture equipment to build computer hardware, develop software applications, construct buildings, or provide goods and services. **To complete the objective** requires that decisions are made, rules and practices are defined, and policies and procedures are in place to guide the organization in its pursuit of achieving its goals and mission
 
