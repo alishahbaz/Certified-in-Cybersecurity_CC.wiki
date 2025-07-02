@@ -2,7 +2,7 @@
 
 
 - **_Domain 1: [Security Principles](https://github.com/alishahbaz/Certified-in-Cybersecurity_CC/wiki/Security-Principles)_**
-- **_Domain 2: Incident Response, Business Continuity and Disaster_**
+- **_Domain 2: [Incident Response, Business Continuity and Disaster] (https://github.com/alishahbaz/Certified-in-Cybersecurity_CC/wiki/)_**
 - **_Domain 3: Access Control Concepts_**
 - **_Domain 4: Network Security_**
 - **_Domain 5: Security Operations_**
