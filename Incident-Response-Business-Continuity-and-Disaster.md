@@ -75,7 +75,7 @@ An event is any measurable occurrence, and most events are harmless. However, if
 operations as soon as possible. Incident response planning is a subset of the greater discipline of business continuity management (BCM)
 
 
-## Components of a Business Continuity Plan
+# Components of a Business Continuity Plan
 
 Business continuity planning (BCP) is the proactive development of procedures to restore business operations after
 a disaster or other significant disruption to the organization.
