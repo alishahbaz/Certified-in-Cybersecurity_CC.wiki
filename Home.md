@@ -1,7 +1,7 @@
 ## Certified-in-Cybersecurity_CC
 
 
-- **_Domain 1: [Security Principles_](https://github.com/alishahbaz/Certified-in-Cybersecurity_CC/wiki/Security-Principles)_**
+- **_Domain 1: [Security Principles](https://github.com/alishahbaz/Certified-in-Cybersecurity_CC/wiki/Security-Principles)_**
 - **_Domain 2: Incident Response, Business Continuity and Disaster_**
 - **_Domain 3: Access Control Concepts_**
 - **_Domain 4: Network Security_**
