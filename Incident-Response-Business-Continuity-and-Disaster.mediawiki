@@ -20,27 +20,13 @@ While security professionals strive to protect systems from malicious attacks or
 reason, security professionals also play the role of first responders. An understanding of incident response starts with knowing the terms used to describe various cyberattacks.
 
 ### Breach
-The loss of control, compromise,
-unauthorized disclosure, unauthorized
-acquisition, or any similar occurrence where:
-a person other than an authorized user
-accesses or potentially accesses personally
-identifiable information; or an authorized
-user accesses personally identifiable
-information for other than an authorized
-purpose. NIST SP 800-53 Rev. 5
+The loss of control, compromise, unauthorized disclosure, unauthorized acquisition, or any similar occurrence where: a person other than an authorized user accesses or potentially accesses personally identifiable information; or an authorized user accesses personally identifiable
+information for other than an authorized purpose. NIST SP 800-53 Rev. 5
 
 ### Exploit
-A particular attack. It is named this
-way because these attacks exploit
-system vulnerabilities.
+A particular attack. It is named this way because these attacks exploit system vulnerabilities.
 
-A security event, or combination of events,
-that constitutes a deliberate security
-incident in which an intruder gains, or
-attempts to gain, access to a system or
-system resource without authorization.
-IETF RFC 4949 Ver 2
+A security event, or combination of events, that constitutes a deliberate security incident in which an intruder gains, or attempts to gain, access to a system or system resource without authorization. IETF RFC 4949 Ver 2
 
 ### Vulnerbaility
 Weakness in an information system, system
@@ -82,10 +68,5 @@ patterns, signatures, or methods.
 
 Every organization must be prepared for incidents. Despite the best efforts of an organization’s management and security teams to avoid or prevent problems, it is inevitable that adverse events will happen that have the potential to affect the business mission or objectives
 
-The priority of any incident
-response is to protect life,
-health, and safety. When any
-decision related to priorities
-is to be made, always choose
-safety first.
+The priority of any incident response is to protect life, health, and safety. When any decision related to priorities is to be made, always choose safety first.
 
