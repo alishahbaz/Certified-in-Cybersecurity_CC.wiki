@@ -78,6 +78,7 @@ it does not, in general, fit recognized
 patterns, signatures, or methods.
 
 
-### The Goal of Incident Response
+## The Goal of Incident Response
+
 Every organization must be prepared for incidents. Despite the best efforts of an organization’s management and security teams to avoid or prevent problems, it is inevitable that adverse events will happen that have the potential to affect the business mission or objectives
 
