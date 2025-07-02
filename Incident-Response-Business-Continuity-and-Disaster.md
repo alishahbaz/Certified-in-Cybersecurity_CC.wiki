@@ -68,7 +68,7 @@ assets, individuals, other organizations, or
 the nation through an information system
 via unauthorized access, destruction,
 disclosure, modification of information, and/
-or denial of service. NIST SP 800-30 Rev 1
+or denial of service. NIST SP 800-30 Rev1
 
 ### Zero day
 A previously unknown system vulnerability
