@@ -110,8 +110,7 @@ calls during the transition to temporary office space. With the execution of the
 The intent of a business continuity plan is to sustain business operations while recovering from a significant disruption. 
 An event has created a disturbance in the environment, and now you need to know how to maintain the business.
 
-**A key part of the plan is**
-**communication, including**
+**A key part of the plan is****communication, including**
 **multiple contact**
 **methodologies and backup**
 **numbers in case of a disruption**
