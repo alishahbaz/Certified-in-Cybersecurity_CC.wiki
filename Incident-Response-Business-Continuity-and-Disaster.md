@@ -119,4 +119,7 @@ The first step is to call the appropriate individuals and start to activate the 
 communications, specific numbers in specific networks can bypass the normal cell phone services and use military-grade networks. Those will be assigned to authorized individuals for hospitals or other critical infrastructures in case of a major disruption or cyberattack so they
 can maintain essential activity
 
+### Components of the Incident Response Plan
+
+The incident response policy should reference an incident response plan that all employees will follow, depending on their role in the process. The plan may contain several procedures and standards related to incident response. It is a living representation of an organization’s incident response policy.
 
