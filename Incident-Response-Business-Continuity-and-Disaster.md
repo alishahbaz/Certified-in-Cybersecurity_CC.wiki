@@ -103,3 +103,18 @@ Through a previously signed agreement, the company has an alternative area in wh
 In this scenario, the BIA already identified the dependencies of customer billing inquiries and revenue. Because the company has ample cash reserves, a week without billing is acceptable during this interruption to normal business. Pre-planning was realized by having
 an alternate work area ready for the personnel and having the customer service department handle the billing department’s
 calls during the transition to temporary office space. With the execution of the plan, there was no material interruption to the company’s business or its ability to provide services to its customers— indicating a successful implementation of the business continuity plan
+
+### The Importance of Business Continuity
+
+
+The intent of a business continuity plan is to sustain business operations while recovering from a significant disruption. 
+An event has created a disturbance in the environment, and now you need to know how to maintain the business.
+
+**A key part of the plan is**
+**communication, including**
+**multiple contact**
+**methodologies and backup**
+**numbers in case of a disruption**
+**of power or communications**
+
+
