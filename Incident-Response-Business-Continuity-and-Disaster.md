@@ -82,3 +82,10 @@ patterns, signatures, or methods.
 
 Every organization must be prepared for incidents. Despite the best efforts of an organization’s management and security teams to avoid or prevent problems, it is inevitable that adverse events will happen that have the potential to affect the business mission or objectives
 
+The priority of any incident
+response is to protect life,
+health, and safety. When any
+decision related to priorities
+is to be made, always choose
+safety first.
+
