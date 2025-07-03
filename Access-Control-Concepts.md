@@ -137,6 +137,12 @@ Systems often monitor access to private information, and if logs indicate that s
 **The more critical information a person has access to, the greater the security should be around that access. They should definitely have multi-factor authentication, for example.**
 
 
+### Logical Access Controls
+
+What are Logical Access Controls?
+These types of electronic tools limit who can get logical access to an asset, even if the person already has physical access.
+
+
 
 
 
