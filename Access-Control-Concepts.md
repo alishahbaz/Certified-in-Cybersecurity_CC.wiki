@@ -45,10 +45,10 @@ It is about granting the appropriate level of access to authorized personnel and
 **A subject can be defined as any entity that requests access to assets.** The entity requesting access may be a user, a client, a process, or a program, for example. A subject is the initiator of a request for service; therefore, a subject is referred to as “active."
 
 A subject:
-● Is a user, a process, a procedure, a client (or a server), a program, or a device such as an endpoint, workstation, smartphone or removable storage device with onboard firmware.
-● Is active: It initiates a request for access to resources or services.
-● Requests a service from an object.
-● Should have a level of clearance (permissions) that relates to its ability to successfully access services or resources
+* Is a user, a process, a procedure, a client (or a server), a program, or a device such as an endpoint, workstation, smartphone or removable storage device with onboard firmware.
+* Is active: It initiates a request for access to resources or services.
+* Requests a service from an object.
+* Should have a level of clearance (permissions) that relates to its ability to successfully access services or resources
 
 
 
