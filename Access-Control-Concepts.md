@@ -317,5 +317,46 @@ operations, such as daily email tasks, are
 done without a higher level of access.
 
 
+## Privileged Accounts
+
+**Privileged accounts are those with**
+**permissions beyond those of normal users,**
+**such as managers and administrators.**
+
+
+Broadly speaking, these accounts have elevated privileges and are used by many different classes of users, including:
+* Systems administrators, who have the
+principal responsibilities for operating
+systems, applications deployment,
+and performance management.
+
+* Help desk or IT support staff, who
+often need to view or manipulate
+endpoints, server, and applications
+platforms by using privileged
+or restricted operations.
+
+* Security analysts, who may
+require rapid access to the
+entire IT infrastructure, systems,
+endpoints, and data environment
+of the organization
+
+Other classes of privileged user accounts
+may be created on a per-client or per-
+project basis, to allow a member of that
+project or client service team to have
+greater control over data and applications.
+These few examples indicate that
+organizations often need to delegate
+the capability to manage and protect
+information assets to various managers,
+supervisors, leadership, or support
+staff with differing levels of authority
+and responsibility. This delegation, of
+course, should be contingent upon
+trustworthiness, since misuse or abuse
+of these privileges could lead to harm for
+the organization and its stakeholders
 
 
