@@ -126,3 +126,24 @@ The incident response policy should reference an incident response plan that all
 The organization’s vision, strategy and mission should shape the incident response process. Procedures to implement the plan should define
 the technical processes, techniques, checklists, and other tools that teams will use when responding to an incident
 
+Here are the components commonly found in an incident response plan:
+Preparation > Detection & Analysis <Repeat> Containment, Eradication, & Recovery > Post-Incident Activity <Repeat>
+
+**Preparation**
+* Develop a policy approved by management.
+* Identify critical data and systems and any single points of failure.
+* Train staff on incident response.
+* Implement an incident response team.
+* Practice Incident Identification(first response).
+* Identify roles and responsibilities.
+* Plan the coordination of communication between stakeholders.
+* Consider the possibility that a primary method of communication may not be available
+
+**Detection & Analysis**
+
+* Monitor all possible attack vectors.
+* Analyze the incident using known data and threat intelligence.
+* Prioritize incident response.
+* Standardize incident documentation
+
+
