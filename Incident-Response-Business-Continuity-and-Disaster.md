@@ -157,3 +157,5 @@ needed by an organization, both during the period of disruption caused by any ev
 The recovery of a business function may be done independently of the recovery of IT and communications services; however, the
 recovery of IT is often crucial to the recovery and sustainment of business operations. Whereas business continuity planning
 is about maintaining critical business functions, disaster recovery planning is about restoring IT and communications back to full operations after a disruption
+
+Business continuity planning (BCP) centers on maintaining critical business functions, while disaster recovery planning (DRP) specifically targets the restoration of IT and communications services essential for business operations.
