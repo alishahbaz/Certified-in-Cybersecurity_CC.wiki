@@ -67,3 +67,8 @@ An object:
 * Is passive.
 * Responds to a request.
 * May have a classification
+
+**Rules:**
+
+**An access rule is an instruction developed to allow or deny access to an object by comparing the validated identity of the subject to an
+access control list.**
