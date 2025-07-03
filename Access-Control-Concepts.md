@@ -8,7 +8,7 @@ Practice the terminology of access controls and review concepts of access contro
  
 
 ### Key Topics Include
- 
+
 Security Control Protocols.
 Access Control Strategies.
 User Privilege Administration.
