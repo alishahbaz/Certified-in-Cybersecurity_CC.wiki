@@ -208,4 +208,10 @@ the value of what is being protected.
 **the correct level of control.**
 
 
+### Role-Based Access Control
+
+Role-based access control works well in an environment with high staff turnover and multiple personnel with similar access requirements.
+
+*** Role-Based Access Control (RBAC) in the Workplace**
+
 
