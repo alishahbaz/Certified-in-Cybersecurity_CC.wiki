@@ -27,23 +27,28 @@ The firewall can also prevent information on the inside from going out into the 
 
 ### Controls Overview
 
-It can be argued that access controls are the
-heart of an information security program.
+It can be argued that access controls are the heart of an information security program.
 
-But in the end, security all comes down
-to who can get access to organizational
-assets (buildings, data, systems, etc.) and
-what they can do when they get access.
+But in the end, security all comes down to who can get access to organizational assets (buildings, data, systems, etc.) and what they can do when they get access.
 
-Access controls are not just about
-restricting access to information systems
-and data, but also about allowing access.
+Access controls are not just about restricting access to information systems and data, but also about allowing access.
 
-It is about granting the appropriate
-level of access to authorized personnel
-and processes and denying access to
-unauthorized functions or individuals.
+It is about granting the appropriate level of access to authorized personnel and processes and denying access to unauthorized functions or individuals.
 
+### Access is based on three elements:
+
+* Subjects
+* Objects 
+* Rules
+
+* Subjects
+**A subject can be defined as any entity that requests access to assets.** The entity requesting access may be a user, a client, a process, or a program, for example. A subject is the initiator of a request for service; therefore, a subject is referred to as “active."
+
+A subject:
+● Is a user, a process, a procedure, a client (or a server), a program, or a device such as an endpoint, workstation, smartphone or removable storage device with onboard firmware.
+● Is active: It initiates a request for access to resources or services.
+● Requests a service from an object.
+● Should have a level of clearance (permissions) that relates to its ability to successfully access services or resources
 
 
 
