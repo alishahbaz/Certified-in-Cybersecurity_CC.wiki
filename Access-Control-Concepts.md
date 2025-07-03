@@ -44,11 +44,26 @@ It is about granting the appropriate level of access to authorized personnel and
 * Subjects
 **A subject can be defined as any entity that requests access to assets.** The entity requesting access may be a user, a client, a process, or a program, for example. A subject is the initiator of a request for service; therefore, a subject is referred to as “active."
 
-**A subject:**
+**Subjects:**
 * Is a user, a process, a procedure, a client (or a server), a program, or a device such as an endpoint, workstation, smartphone or removable storage device with onboard firmware.
 * Is active: It initiates a request for access to resources or services.
 * Requests a service from an object.
 * Should have a level of clearance (permissions) that relates to its ability to successfully access services or resources
 
+**Objects:**
 
+**By definition, anything that a subject attempts to access is referred to as an object.**
 
+An object is a device, process, person, user, program, server, client, or other entity that responds to a request for service. Whereas a subject is active in that it initiates a request for a service, an object is passive in that it takes no action until called upon by a subject. When requested, an object will respond to the request it receives, and if the request is wrong, the response will probably not be
+what the subject really wanted either.
+
+Note that by definition, objects do not contain their own access control logic. Objects are passive, not active (in access control terms), and must be protected from unauthorized access by some other layers of functionality in the system, such as the integrated identity and access
+management system
+
+An object has an owner, and the owner has the right to determine who or what should be allowed access to their object. Quite often the rules of access are recorded in a rule base or access control list.
+An object:
+* Is a building, a computer, a file, a database, a printer or scanner, a server, a communications resource, a block of memory, an input/output port, a person, a software task, a thread, or a process.
+* Is anything that provides service to a user.
+* Is passive.
+* Responds to a request.
+* May have a classification
