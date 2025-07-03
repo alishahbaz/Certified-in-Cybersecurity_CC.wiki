@@ -130,6 +130,7 @@ Here are the components commonly found in an incident response plan:
 Preparation > Detection & Analysis <Repeat> Containment, Eradication, & Recovery > Post-Incident Activity <Repeat>
 
 **Preparation**
+
 * Develop a policy approved by management.
 * Identify critical data and systems and any single points of failure.
 * Train staff on incident response.
