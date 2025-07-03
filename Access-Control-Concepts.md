@@ -108,9 +108,9 @@ When a company has information at multiple sensitivity levels, it might require 
 For a non-technical example, consider the multiple layers of access required to get to the actual data in a data center. First, a lock
 on the door provides a physical barrier to access the data storage devices. Second, a technical access rule prevents access to the data via the network. Finally, a policy or administrative control defines the rules that assign access to authorized individuals
 
-* Physical Controls
-* Logical/Technical Controls
-* Administrative Controls
+* Physical Controls ( Tangible Controls)
+* Logical/Technical Controls ( Passwords/Programming to limit access)
+* Administrative Controls ( Policies and Procedures)
 * Assets
 
 
