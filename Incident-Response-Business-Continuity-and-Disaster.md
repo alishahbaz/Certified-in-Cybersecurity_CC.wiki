@@ -29,39 +29,19 @@ A particular attack. It is named this way because these attacks exploit system v
 A security event, or combination of events, that constitutes a deliberate security incident in which an intruder gains, or attempts to gain, access to a system or system resource without authorization. IETF RFC 4949 Ver 2
 
 ### Vulnerbaility
-Weakness in an information system, system
-security procedures, internal controls, or
-implementation that could be exploited by
-a threat source. NIST SP 800-30 Rev 1
+Weakness in an information system, system security procedures, internal controls, or implementation that could be exploited by a threat source. NIST SP 800-30 Rev 1
 
 ### Event
-Any observable occurrence in a network
-or system. NIST SP 800-61 Rev 2
+Any observable occurrence in a network or system. NIST SP 800-61 Rev 2
 
 ### Incident
-An event that actually or potentially
-jeopardizes the confidentiality, integrity,
-or availability of an information system
-or the information the system processes,
-stores, or transmits.
+An event that actually or potentially jeopardizes the confidentiality, integrity, or availability of an information system or the information the system processes, stores, or transmits.
 
 ### Threat
-Any circumstance or event with the
-potential to adversely impact organizational
-operations (including mission, functions,
-image, or reputation), organizational
-assets, individuals, other organizations, or
-the nation through an information system
-via unauthorized access, destruction,
-disclosure, modification of information, and/
-or denial of service. NIST SP 800-30 Rev1
+Any circumstance or event with the potential to adversely impact organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, or the nation through an information system via unauthorized access, destruction, disclosure, modification of information, and/ or denial of service. NIST SP 800-30 Rev1
 
 ### Zero day
-A previously unknown system vulnerability
-with the potential of exploitation without
-risk of detection or prevention because
-it does not, in general, fit recognized
-patterns, signatures, or methods.
+A previously unknown system vulnerability with the potential of exploitation without risk of detection or prevention because it does not, in general, fit recognized patterns, signatures, or methods.
 
 
 ## The Goal of Incident Response
@@ -163,3 +143,12 @@ Preparation > Detection & Analysis <Repeat> Containment, Eradication, & Recovery
 * Detection and Analysis
 * Containment, Eradication, and Recovery
 * Post-incident Activity
+
+
+## The Goal of Disaster Recovery
+
+Disaster recovery planning steps in where business continuity (BC) leaves off.
+
+When a disaster strikes or an interruption of business activities occurs, the disaster recovery plan (DRP) guides the actions
+of emergency response personnel until the end goal is reached—which is to see the business restored to full last-known reliable operations.
+
