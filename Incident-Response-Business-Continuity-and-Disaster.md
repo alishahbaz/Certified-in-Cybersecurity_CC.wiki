@@ -148,3 +148,18 @@ Preparation > Detection & Analysis <Repeat> Containment, Eradication, & Recovery
 * Standardize incident documentation
 
 
+**Containment**
+
+* Gather evidence.
+* Choose an appropriate containment strategy.
+* Identify the attacker.
+* Isolate the attack.
+
+**Post-Incident Activity**
+
+* Identify evidence that may need to be retained.
+* Document lessons learned. Conduct a retrospective of:
+* Preparation
+* Detection and Analysis
+* Containment, Eradication, and Recovery
+* Post-incident Activity
