@@ -258,3 +258,52 @@ Intrusion detection and prevention refer to capabilities that are part of isolat
 
 IDS types are commonly classified as host-based and network-based. A host-based IDS (HIDS) monitors a single computer or host. A network-based IDS (NIDS) monitors a network by observing network traffic patterns
 
+### Host-based Intrusion Detection System (HIDS)
+
+ HIDS monitors activity on a single
+computer, including process calls
+and information recorded in system,
+application, security, and host-based
+firewall logs. It can often examine events
+in more detail than a NIDS can, and it
+can pinpoint specific files compromised
+in an attack. It can also track processes
+employed by the attacker. A benefit of
+HIDSs over NIDSs is that HIDSs can detect
+anomalies on the host system that NIDSs
+cannot detect.
+For example, a HIDS can detect infections
+where an intruder has infiltrated a system
+and is controlling it remotely. HIDSs
+are more costly to manage than NIDSs
+because they require administrative
+attention on each system, whereas NIDSs
+usually support centralized administration.
+A HIDS cannot detect network attacks
+on other systems
+
+### Network Intrusion Detection System (NIDS)
+
+NIDS monitors and evaluates network
+activity to detect attacks or event
+anomalies. It cannot monitor the content
+of encrypted traffic but can monitor other
+packet details. A single NIDS can monitor
+a large network by using remote sensors
+to collect data at key network locations
+that send data to a central management
+console. These sensors can monitor
+traffic at routers, firewalls, network
+switches that support port mirroring,
+and other types of network taps.
+A NIDS has very little negative effect on
+the overall network performance, and
+when it is deployed on a single-purpose
+system, it doesn’t adversely affect
+performance on any other computer. A
+NIDS is usually able to detect the initiation
+of an attack or ongoing attacks, but they
+can’t always provide information about
+the success of an attack. They won’t know
+if an attack affected specific systems,
+user accounts, files, or applications
