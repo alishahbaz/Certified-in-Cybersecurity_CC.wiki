@@ -381,7 +381,7 @@ protect individual systems
 software. A primary countermeasure
 is anti-malware software
 
-## Antivirus
+### Antivirus
 
 The use of antivirus products
 is strongly encouraged as
@@ -411,7 +411,7 @@ endpoint solutions also include software
 firewalls and IDS or IPS systems.
 
 
-## Scans
+### Scans
 
 Regular vulnerability and port scans are a
 good way to evaluate the effectiveness of
@@ -423,6 +423,56 @@ become exposed, and where security
 policies are either ineffective or not
 being followed. Attackers can exploit
 any of these vulnerabilities
+
+
+### Firewalls
+
+In building construction or
+vehicle design, a firewall is a
+specially built physical barrier
+that prevents the spread
+of fire from one area of the
+structure to another or from
+one compartment of a vehicle
+to another.
+
+Early computer security engineers
+borrowed that name for the devices and
+services that isolate network segments
+from each other, as a security measure. As
+a result, firewalling refers to the process
+of designing, using, or operating different
+processes in ways that isolate high-risk
+activities from lower-risk ones
+
+Firewalls enforce policies by filtering
+network traffic based on a set of rules.
+While a firewall should always be placed at
+internet gateways, other internal network
+considerations and conditions determine
+where a firewall would be employed, such
+as network zoning or segregation of
+different levels of sensitivity.
+Firewalls have rapidly evolved over time
+to provide enhanced security capabilities.
+This growth in capabilities can be seen
+in the graphic below, which contrasts an
+oversimplified view of traditional and next-
+generation firewalls.
+It integrates a variety of threat
+management capabilities into a single
+framework, including proxy services,
+intrusion prevention services (IPS) and
+tight integration with the identity and
+access management (IAM) environment
+to ensure only authorized users are
+permitted to pass traffic across the
+infrastructure. While firewalls can manage
+traffic at Layers 2 (MAC addresses), 3 (IP
+ranges) and 7 (application programming
+interface (API) and application firewalls),
+the traditional implementation has been
+to control traffic at Layer 4
 
 
 
