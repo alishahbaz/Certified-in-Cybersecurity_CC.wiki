@@ -34,7 +34,7 @@ A network is simply two or more computers linked together to share data, informa
 
 **Network Devices**
 
-****Hubs****
+_******Hubs******_
 Hubs are used to connect multiple devices in a network. They’re less likely to be seen in business or corporate networks than in home networks. Hubs are wired devices and are not as smart as switches or routers.
 
 **Switch**
