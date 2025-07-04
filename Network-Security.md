@@ -22,14 +22,10 @@
 ## Networking
 
 ### **What is Networking**
-
 A network is simply two or more computers linked together to share data, information or resources.
 
-
 ### **There are two basic types of networks:**
-
 * A local area network (LAN) is a network typically spanning a single loor or building. This is commonly a limited geographical area.
-
 * Wide area network (WAN) is the term usually assigned to the long-distance connections between geographically remote networks.
 
 **Network Devices**
@@ -87,7 +83,6 @@ than workstations to protect the
 information they contain
 
 _**Endpoint**_
-
 Endpoints are the ends of a network
 communication link. One end is o en at a
 server where a resource resides, and the
@@ -98,7 +93,6 @@ laptop, tablet, mobile phone, or any other
 end user device.
 
 _**Other Networking Terms**_
-
 **Ethernet** (IEEE 802.3) is a standard
 that de ines wired connections of
 networked devices
@@ -109,7 +103,6 @@ disparate devices can communicate
 over the same cable
 
 **Device Address**
-
 **MAC**
 Every network device is assigned a Media
 Access Control (MAC) address. An example
@@ -121,7 +114,6 @@ MAC address in the same local network;
 otherwise an address con lict occurs
 
 **IP**
-
 While MAC addresses are generally
 assigned in the irmware of the interace, IP
 hosts associate that address with a unique
@@ -236,7 +228,7 @@ have vulnerabilities.
 Microsegmentation
 
 
-## Tools to Identify and Prevent Threats
+###  Tools to Identify and Prevent Threats
 
 
 Tool | Description | Identifies Threats | Prevents Threats
@@ -250,4 +242,17 @@ Scans | Evaluates effectiveness of security controls | ✔️ | ❌
 Firewall | Filters/manages network traffic | ✔️ | ✔️
 IPS (HIPS/NIPS) | Actively detects and blocks threats | ✔️ | ✔️
 
+
+
+## Intrusion Detection System (IDS)
+
+An intrusion occurs when an attacker is able to bypass or thwart security mechanisms and gain access to an organization’s resources.
+
+Intrusion detection is a specific form of monitoring that monitors recorded information and real-time events to detect abnormal activity indicating a potential incident or intrusion.
+
+**An intrusion detection system (IDS) automates the inspection of logs and real-time system events to detect intrusion attempts and system failures. An IDS is intended as part of a defense-in-depth security plan. It will work with, and complement, other security mechanisms such as firewalls, but it does not replace them.**
+
+IDSs can recognize attacks that come from external connections, such as an attack from the internet, and attacks that spread internally, such as a malicious worm. Once they detect a suspicious event, they respond by sending alerts or raising alarms.
+A primary goal of an IDS is to provide a means for a timely and accurate response to intrusions. Intrusion detection and prevention refer to
+capabilities that are part of isolating and protecting a more secure or more trusted domain or zone from one that is less trusted or less secure. These are natural functions to expect of a firewall, for example. IDS types are commonly classified as host-based and network-based. A host-based IDS (HIDS) monitors a single computer or host. A network-based IDS (NIDS) monitors a network by observing network traffic patterns
 
