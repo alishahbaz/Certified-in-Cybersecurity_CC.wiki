@@ -332,3 +332,14 @@ resources accordingly.
 SIEM systems can be used along with other
 components (defense-in-depth) as part of
 an overall information security program
+
+
+## Preventing Threats
+
+While there is no single step you can take to
+protect against all threats, there are some
+basic steps you can take that help reduce
+the risk of many types of threat
+
+
+
