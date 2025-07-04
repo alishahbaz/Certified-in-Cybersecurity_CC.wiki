@@ -84,9 +84,9 @@ information they contain
 
 _**Endpoint**_
 Endpoints are the ends of a network
-communication link. One end is o en at a
+communication link. One end is often at a
 server where a resource resides, and the
-other end is o en a client making a request
+other end is often a client making a request
 to use a network resource. An endpoint can
 be another server, desktop workstation,
 laptop, tablet, mobile phone, or any other
