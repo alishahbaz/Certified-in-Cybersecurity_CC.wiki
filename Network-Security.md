@@ -475,7 +475,7 @@ the traditional implementation has been
 to control traffic at Layer 4
 
 
-## Intrusion Prevention System (IPS)
+### Intrusion Prevention System (IPS)
 
 **An intrusion prevention**
 **system (IPS) is a special type**
