@@ -21,14 +21,12 @@
 
 ## Networking
 
-**What is Networking**
+### **What is Networking**
 
-A network is simply two or more
-computers linked together to share
-data, information or resources.
+A network is simply two or more computers linked together to share data, information or resources.
 
 
-**There are two basic types of networks:**
+### **There are two basic types of networks:**
 
 * A local area network (LAN) is a network typically spanning a single loor or building. This is commonly a limited geographical area.
 
@@ -37,7 +35,7 @@ data, information or resources.
 **Network Devices**
 
 **Hubs**
-Hubs are used to connect multiple devices in a network. They’re less likely to be seen in business or corporate networks than in home networks. Hubs are wired devices and are not as smar as switches or routers.
+Hubs are used to connect multiple devices in a network. They’re less likely to be seen in business or corporate networks than in home networks. Hubs are wired devices and are not as smart as switches or routers.
 
 **Switch**
 Rather than using a hub, you might consider
@@ -45,9 +43,9 @@ using a switch, or what is also known as an
 intelligent hub. Switches are wired devices
 that know the addresses of the devices
 connected to them and route tra ic to that
-por/device rather than retransmitting to all
+port/device rather than retransmitting to all
 devices.
-O fering greater e iciency for tra ic
+O fering greater e iciency for traffic
 delivery and improving the overall
 throughput of data, switches are smarer
 than hubs, but not as smar as routers.
@@ -56,7 +54,7 @@ domains when used to create VLANs
 
 **Router**
 Routers are used to control tra ic low on
-networks and are o en used to connect
+networks and are often used to connect
 similar networks and control tra ic low
 between them. Routers can be wired or
 wireless and can connect multiple switches.
@@ -66,14 +64,14 @@ tra ic to low across the network.
 
 **Firewall**
 Firewalls are essential tools in managing and
-controlling network tra ic and protecting
+controlling network traffic and protecting
 the network. A irewall is a network device
-used to ilter tra ic. It is typically deployed
+used to ilter traffic. It is typically deployed
 between a private network and the internet,
 but it can also be deployed between
-deparments (segmented networks) within
+departments (segmented networks) within
 an organization (overall network). Firewalls
-ilter tra ic based on a de ined set of rules,
+ilter traffic based on a de ined set of rules,
 also called ilters or access control lists
 
 **Server**
