@@ -499,3 +499,30 @@ based attacks, it is common to see the
 IPS function integrated into firewalls.
 Just like IDS, there are Network-based
 IPS (NIPS) and Host-based IPS (HIPS).
+
+
+## Network Segmentation: Demilitarized Zone (DMZ)
+
+**Network segmentation is**
+**an effective way to achieve**
+**defense in depth for**
+**distributed or multitiered**
+**applications. The use of a**
+**demilitarized zone (DMZ), for**
+**example, is a common practice**
+**in security architecture**
+
+With a DMZ, host systems that are
+accessible through the irewall are
+physically separated from the internal
+network by means of secured switches or
+by using an additional irewall to control
+tra ic between the web server and the
+internal network. Application DMZs (or
+semi-trusted networks) are frequently
+used today to limit access to application
+servers to those networks or systems
+that have a legitimate need to connect.
+
+
+
