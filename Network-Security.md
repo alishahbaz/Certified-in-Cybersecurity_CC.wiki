@@ -65,7 +65,6 @@ determine the most e icient “route” for the
 tra ic to low across the network.
 
 **Firewall**
-
 Firewalls are essential tools in managing and
 controlling network tra ic and protecting
 the network. A irewall is a network device
@@ -110,7 +109,7 @@ networked devices
 This standard de ines the way data is
 formatted over the wire to ensure
 disparate devices can communicate
-over the same cables
+over the same cable
 
 **Device Address**
 
@@ -135,5 +134,3 @@ the network and can be useful to maintain
 communications when a physical device is
 swapped with new hardware. Examples are
 192.168.1.1 and 2001:db8:: f:0:
-
-
