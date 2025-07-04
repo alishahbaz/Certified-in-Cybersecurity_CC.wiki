@@ -342,4 +342,87 @@ basic steps you can take that help reduce
 the risk of many types of threat
 
 
+* Keep systems and applications up to
+date. Vendors regularly release patches
+to correct bugs and security flaws, but
+these only help when they are applied.
+Patch management ensures that
+systems and applications are kept up to
+date with relevant patches
+
+
+* Remove or disable unneeded services
+and protocols. If a system doesn’t need
+a service or protocol, it should not be
+running. Attackers cannot exploit a
+vulnerability in a service or protocol that
+isn’t running on a system. As an extreme
+contrast, imagine a web server is running
+every available service and protocol. It is
+vulnerable to potential attacks on any of
+these services and protocols.
+
+
+* Use intrusion detection and
+prevention systems. Intrusion
+detection and prevention systems
+observe activity, attempt to detect
+threats, and provide alerts. They can
+often block or stop attacks
+
+
+* Use firewalls. Firewalls can prevent
+many different types of threats.
+Network-based firewalls protect entire
+networks, and host-based firewalls
+protect individual systems
+
+* Use up-to-date anti-malware
+software. A primary countermeasure
+is anti-malware software
+
+## Antivirus
+
+The use of antivirus products
+is strongly encouraged as
+a security best practice
+and is a requirement for
+compliance with the Payment
+Card Industry Data Security
+Standard (PCI DSS).
+
+There are several antivirus products available,
+and many can be deployed as part of an
+enterprise solution that integrates with
+several other security products.
+Antivirus systems try to identify malware
+based on the signature of known malware
+or by detecting abnormal activity on
+a system. This identification is done
+with various types of scanners, pattern
+recognition, and advanced machine
+learning algorithms.
+
+Anti-malware now goes beyond just virus
+protection as modern solutions try to
+provide a more holistic approach detecting
+rootkits, ransomware, and spyware. Many
+endpoint solutions also include software
+firewalls and IDS or IPS systems.
+
+
+## Scans
+
+Regular vulnerability and port scans are a
+good way to evaluate the effectiveness of
+security controls used within an organization.
+They may reveal areas where patches or
+security settings are insufficient, where
+new vulnerabilities have developed or
+become exposed, and where security
+policies are either ineffective or not
+being followed. Attackers can exploit
+any of these vulnerabilities
+
+
 
