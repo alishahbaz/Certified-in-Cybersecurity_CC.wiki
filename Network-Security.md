@@ -37,7 +37,7 @@ A network is simply two or more computers linked together to share data, informa
 _******Hubs******_
 Hubs are used to connect multiple devices in a network. They’re less likely to be seen in business or corporate networks than in home networks. Hubs are wired devices and are not as smart as switches or routers.
 
-**Switch**
+_**Switch**_
 Rather than using a hub, you might consider
 using a switch, or what is also known as an
 intelligent hub. Switches are wired devices
@@ -52,7 +52,7 @@ than hubs, but not as smar as routers.
 Switches can also create separate broadcast
 domains when used to create VLANs
 
-**Router**
+_**Router**_
 Routers are used to control tra ic low on
 networks and are often used to connect
 similar networks and control tra ic low
@@ -62,7 +62,7 @@ Smarer than hubs and switches, routers
 determine the most e icient “route” for the
 tra ic to low across the network.
 
-**Firewall**
+_**Firewall**_
 Firewalls are essential tools in managing and
 controlling network traffic and protecting
 the network. A irewall is a network device
@@ -74,8 +74,7 @@ an organization (overall network). Firewalls
 ilter traffic based on a de ined set of rules,
 also called ilters or access control lists
 
-**Server**
-
+_**Server**_
 A server is a computer that provides
 information to other computers on a
 network. Some common servers are
@@ -87,7 +86,7 @@ Servers are usually secured di ferently
 than workstations to protect the
 information they contain
 
-**Endpoint**
+_**Endpoint**_
 
 Endpoints are the ends of a network
 communication link. One end is o en at a
@@ -98,7 +97,7 @@ be another server, desktop workstation,
 laptop, tablet, mobile phone, or any other
 end user device.
 
-**Other Networking Terms**
+_**Other Networking Terms**_
 
 **Ethernet** (IEEE 802.3) is a standard
 that de ines wired connections of
