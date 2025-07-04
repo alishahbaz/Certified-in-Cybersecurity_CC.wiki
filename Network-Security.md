@@ -307,3 +307,23 @@ can’t always provide information about
 the success of an attack. They won’t know
 if an attack affected specific systems,
 user accounts, files, or applications
+
+### Security Information and Event Management (SIEM)
+
+Security management involves the use of
+tools that collect information about the IT
+environment from many disparate sources
+to better examine the overall security of the
+organization and streamline security efforts.
+
+These tools are generally known as security
+information and event management
+(or SI-E-M, pronounced “SIM”) solutions.
+The general idea of a SIEM solution is to
+gather log data from various sources
+across the enterprise to better understand
+potential security concerns and apportion
+resources accordingly.
+SIEM systems can be used along with other
+components (defense-in-depth) as part of
+an overall information security program
