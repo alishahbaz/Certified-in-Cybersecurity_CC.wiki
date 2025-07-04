@@ -133,7 +133,7 @@ swapped with new hardware. Examples are
 192.168.1.1 and 2001:db8:: f:0:
 
 
-**### Microsegmentation**
+### Microsegmentation
 
 The toolsets of current
 adversaries are polymorphic
@@ -170,7 +170,7 @@ service delivery in the data center and
 become apt at detecting and preventing
 advanced persistent threats.
 
-● Microsegmentation allows for granular
+* Microsegmentation allows for granular
 restrictions within the IT environment,
 to the point where rules can be applied
 to individual machines and/or users, and
@@ -181,7 +181,7 @@ machine, at which time of day, with which
 credentials, and which services those
 connections can use.
 
-● Microsegmentation uses logical rules,
+* Microsegmentation uses logical rules,
 not physical rules, and does not require
 additional hardware or manual interaction
 with the device (that is, the administrator
@@ -190,13 +190,13 @@ without having to physically touch each
 device or the cables connecting it to the
 networked environment).
 
-● Microsegmentation is the ultimate end
+* Microsegmentation is the ultimate end
 state of the defense-in-depth philosophy;
 no single point of access within the
 IT environment can lead to broader
 compromise.
 
-● Microsegmentation is crucial in shared
+* Microsegmentation is crucial in shared
 environments, such as the cloud, where
 more than one customer’s data and
 functionality might reside on the same
@@ -205,7 +205,7 @@ device(s), and where third-party personnel
 for the cloud provider, not the customer)
 might have physical access to the devices.
 
-● Microsegmentation allows the
+* Microsegmentation allows the
 organization to limit which business
 functions, units, offices, or departments
 can communicate with others, to enforce
@@ -220,7 +220,7 @@ sensitive data is not available to other
 business units, thus reducing the risk of
 exposure.
 
-● In modern environments,
+* In modern environments,
 microsegmentation is available because
 of virtualization and software-defined
 networking (SDN) technologies. In the
@@ -228,7 +228,7 @@ cloud, the tools for applying this strategy
 are often called “virtual private networks
 (VPN)” or “security groups.”
 
-● Even in your home, microsegmentation
+* Even in your home, microsegmentation
 can be used to separate computers from
 smart TVs, air conditioning, and smart
 appliances, which can be connected and
