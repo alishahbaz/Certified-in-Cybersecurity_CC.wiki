@@ -109,16 +109,16 @@ Access Control (MAC) address. An example
 is 00-13-02-1F-58-F5. The irst 3 bytes
 (24 bits) of the address denote the vendor
 or manufacturer of the physical network
-interace. No two devices can have the same
+interface. No two devices can have the same
 MAC address in the same local network;
 otherwise an address con lict occurs
 
 **IP**
 While MAC addresses are generally
-assigned in the irmware of the interace, IP
+assigned in the irmware of the interface, IP
 hosts associate that address with a unique
 logical address. This logical IP address
-represents the network interace within
+represents the network interface within
 the network and can be useful to maintain
 communications when a physical device is
 swapped with new hardware. Examples are
