@@ -235,3 +235,19 @@ appliances, which can be connected and
 have vulnerabilities.
 Microsegmentation
 
+
+## Tools to Identify and Prevent Threats
+
+
+Tool | Description | Identifies Threats | Prevents Threats
+-- | -- | -- | --
+IDS | Detects abnormal activity, intrusions, and system failures | ✔️ | ❌
+HIDS | Monitors activity on a single host | ✔️ | ❌
+NIDS | Monitors/evaluates network activity | ✔️ | ❌
+SIEM | Gathers and analyzes logs across systems | ✔️ | ❌
+Antivirus/Anti-malware | Identifies malicious software or processes | ✔️ | ✔️
+Scans | Evaluates effectiveness of security controls | ✔️ | ❌
+Firewall | Filters/manages network traffic | ✔️ | ✔️
+IPS (HIPS/NIPS) | Actively detects and blocks threats | ✔️ | ✔️
+
+
