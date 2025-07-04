@@ -38,37 +38,37 @@ Rather than using a hub, you might consider
 using a switch, or what is also known as an
 intelligent hub. Switches are wired devices
 that know the addresses of the devices
-connected to them and route tra ic to that
+connected to them and route traffic to that
 port/device rather than retransmitting to all
 devices.
 O fering greater e iciency for traffic
 delivery and improving the overall
 throughput of data, switches are smarer
-than hubs, but not as smar as routers.
+than hubs, but not as smart as routers.
 Switches can also create separate broadcast
 domains when used to create VLANs
 
 _**Router**_
-Routers are used to control tra ic low on
+Routers are used to control trffic low on
 networks and are often used to connect
-similar networks and control tra ic low
+similar networks and control traffic low
 between them. Routers can be wired or
 wireless and can connect multiple switches.
 Smarer than hubs and switches, routers
-determine the most e icient “route” for the
+determine the most efficient “route” for the
 tra ic to low across the network.
 
 _**Firewall**_
 Firewalls are essential tools in managing and
 controlling network traffic and protecting
-the network. A irewall is a network device
-used to ilter traffic. It is typically deployed
+the network. A firewall is a network device
+used to filter traffic. It is typically deployed
 between a private network and the internet,
 but it can also be deployed between
 departments (segmented networks) within
 an organization (overall network). Firewalls
 ilter traffic based on a de ined set of rules,
-also called ilters or access control lists
+also called filters or access control lists
 
 _**Server**_
 A server is a computer that provides
