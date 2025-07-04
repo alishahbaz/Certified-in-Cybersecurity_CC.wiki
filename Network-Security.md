@@ -475,4 +475,27 @@ the traditional implementation has been
 to control traffic at Layer 4
 
 
+## Intrusion Prevention System (IPS)
 
+**An intrusion prevention**
+**system (IPS) is a special type**
+**of active IDS that automatically**
+**attempts to detect and block**
+**attacks before they reach**
+**target systems**
+
+
+A distinguishing difference between an
+IDS and an IPS is that the IPS is placed
+in line with the traffic.
+In other words, all traffic must pass
+through the IPS and the IPS can choose
+what traffic to forward and what traffic
+to block after analyzing it. This allows
+the IPS to prevent an attack from
+reaching a target. Since IPS systems are
+most effective at preventing network-
+based attacks, it is common to see the
+IPS function integrated into firewalls.
+Just like IDS, there are Network-based
+IPS (NIPS) and Host-based IPS (HIPS).
