@@ -525,4 +525,30 @@ servers to those networks or systems
 that have a legitimate need to connect.
 
 
+### Virtual Private Network (VPN)
+
+A virtual private network
+(VPN) is not necessarily an
+encrypted tunnel. It is simply
+a point-to-point connection
+between two hosts that allows
+them to communicate.
+Secure communications can, of course, be
+provided by the VPN, but only if the security
+protocols have been selected and correctly
+conigured to provide a trusted path over
+an untrusted network, such as the internet.
+Remote users employ VPNs to
+access their organization’s network,
+and depending on the VPN’s
+implementation, they may have most
+of the same resources available to
+them as if they were physically at the
+oice. As an alternative to expensive
+dedicated point-to-point connections,
+organizations use gateway-to-
+gateway VPNs to securely transmit
+information over the internet between
+sites or even with business partners
+
 
